@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>101</order>
+        <published_ref/>
+        <question display_value="Device Future State">4d27aa77c3de32102f2d1173e4013117</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-14 17:11:41</sys_created_on>
+        <sys_id>c187267bc3de32102f2d1173e40131db</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>In stock</sys_name>
+        <sys_package display_value="IPLookup" source="x_380706_iplookup">1907d1f783832210cd1a7230feaad348</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IPLookup">1907d1f783832210cd1a7230feaad348</sys_scope>
+        <sys_update_name>question_choice_c187267bc3de32102f2d1173e40131db</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-14 19:42:57</sys_updated_on>
+        <text>In stock</text>
+        <value>in stock</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=c187267bc3de32102f2d1173e40131db"/>
+</record_update>

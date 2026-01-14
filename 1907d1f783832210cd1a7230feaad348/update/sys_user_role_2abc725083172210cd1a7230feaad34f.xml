@@ -4,6 +4,7 @@
         <can_delegate>true</can_delegate>
         <description/>
         <elevated_privilege>false</elevated_privilege>
+        <federated_id>RH/aKEQcHzCcH68cnapvFNnXZ5UxnJO5OgMmBgYaG7A=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>
         <name>x_380706_iplookup.ipaddressinfo_user</name>
